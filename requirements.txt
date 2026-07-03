@@ -1,0 +1,13 @@
+aioodbc
+pyodbc
+openai
+pyjwt
+matplotlib
+seaborn
+pandas
+botbuilder-core
+botbuilder-schema
+botbuilder-dialogs
+botbuilder-integration-aiohttp
+botbuilder-azure
+azure-storage-blob
